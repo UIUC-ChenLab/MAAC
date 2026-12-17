@@ -89,3 +89,20 @@ Add `--output FILE` to save the full report as JSON.
 The code in this repository is released under the Clear BSD License
 ([`LICENSE`](LICENSE)). The QDMA driver patch in `qdma_driver/` is licensed
 under the GNU GPL v2.
+
+## Citation
+
+If you find our work useful, please cite it as
+
+```bibtex
+@article{cao2026maac,
+  title={MAAC: Multi-Accelerator Architecture and Communication Co-Design for Accelerating Graph Neural Networks},
+  author={Cao, Kaiwen and Jun, Gregory Hyegang and Ren, Wei and Gajjar, Archit and Smith, Scott and Gerstman, Liad and Wu, Kun and Chalamalasetti, Sai Rahul and Dhakal, Aditya and Pedretti, Giacomo and Prakash, Pavana and Hwu, Wen-mei and Milojicic, Dejan and Chen, Deming},
+  journal={IEEE Transactions on Computers},
+  year={2027},
+  volume={76},
+  number={1},
+  pages={311-325},
+  doi={10.1109/TC.2026.3744585}
+}
+```
